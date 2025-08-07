@@ -35,25 +35,56 @@
                 {/* Header */}
                 <div className="bg-teal-700 text-white rounded-lg p-8 mb-8">
                   <h1 className="text-3xl font-bold mb-4">Natera EMR Integration Strategy</h1>
-                  <p className="text-xl mb-4">Product Analysis & Innovation Roadmap</p>
+                  {/* hyphen style instead of em dashes */}
+                  <p className="text-xl mb-4">Product Analysis - Innovation Roadmap</p>
                   <div className="bg-teal-600 rounded-lg p-4">
-                    <p>Strategic assessment of Natera's current EMR capabilities and proposed innovations to accelerate growth in the $5B+ precision oncology market</p>
+                    <p>Strategic assessment of Natera's current EMR capabilities and proposed innovations to accelerate growth in the precision oncology market</p>
                   </div>
                 </div>
 
-                {/* Key Stats */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                {/* Key Stats (US-only, with superscripts and tiny footnotes) */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-2">
+                  {/* Signatera growth */}
                   <div className="bg-white rounded-lg p-6 text-center border">
-                    <div className="text-3xl font-bold text-teal-600 mb-2">60%</div>
-                    <div className="text-gray-600">Signatera Volume Growth</div>
+                    <div className="text-3xl font-bold text-teal-600 mb-2">
+                      52%<span className="align-super text-[0.6em] font-normal">1</span>
+                    </div>
+                    <div className="text-gray-600">YoY Signatera oncology test growth in U.S. (Q1 ’25)</div>
                   </div>
+
+                  {/* U.S. MRD market */}
                   <div className="bg-white rounded-lg p-6 text-center border">
-                    <div className="text-3xl font-bold text-teal-600 mb-2">$5B</div>
-                    <div className="text-gray-600">Potential Market Size</div>
+                    <div className="text-3xl font-bold text-teal-600 mb-2">
+                      $874M<span className="align-super text-[0.6em] font-normal">2</span>
+                    </div>
+                    <div className="text-gray-600">
+                      U.S. MRD testing market (2024) <br /> projected to grow to $2B by 2033
+                    </div>
                   </div>
+
+                  {/* Oncologist adoption */}
                   <div className="bg-white rounded-lg p-6 text-center border">
-                    <div className="text-3xl font-bold text-teal-600 mb-2">40%</div>
-                    <div className="text-gray-600">US Oncologists Ordering</div>
+                    <div className="text-3xl font-bold text-teal-600 mb-2">
+                      &gt;40%<span className="align-super text-[0.6em] font-normal">3</span>
+                    </div>
+                    <div className="text-gray-600">U.S. oncologists who have ordered Signatera</div>
+                  </div>
+                </div>
+
+                {/* Footnotes */}
+                <div className="text-[10px] text-gray-500 max-w-3xl mx-auto text-center mt-2 space-y-1 leading-tight">
+                  <div>
+                    ¹ Signatera U.S. oncology test volume grew 52% YoY in Q1 2025 — per Natera Q1 2025 earnings,
+                     slide 5(“161K clinical oncology tests in Q1 2025 vs 106K in Q1 2024”).
+                    <a className="underline ml-1" href="https://s201.q4cdn.com/354493536/files/doc_financials/2025/q1/Q1-earnings-slides-FINAL.pdf" target="_blank" rel="noreferrer">Source</a>
+                  </div>
+                  <div>
+                    ² U.S. MRD testing market estimated at $873.66M in 2024, projected to reach $2.02B by 2033 - market analysis.
+                    <a className="underline ml-1" href="https://www.grandviewresearch.com/industry-analysis/us-minimal-residual-disease-testing-market-report" target="_blank" rel="noreferrer">Source</a>
+                  </div>
+                  <div>
+                    ³ “&gt;40% of U.S. oncologists have ordered Signatera” - Natera clinician site.
+                    <a className="underline ml-1" href="https://www.natera.com/oncology/signatera-advanced-cancer-detection/clinicians/" target="_blank" rel="noreferrer">Source</a>
                   </div>
                 </div>
 
@@ -61,15 +92,15 @@
                 <div className="bg-white rounded-lg border p-6 mb-8">
                   <div className="bg-amber-50 border-l-4 border-amber-400 p-6">
                     <h2 className="text-xl font-semibold mb-3">Key Finding</h2>
-                    <p className="mb-4">While Natera has established strong EMR integration and intelligent patient education (NEVA) for women's health, there's a significant gap in clinical decision support for their highest-growth oncology products (Signatera/Altera).</p>
+                    <p className="mb-4">While Natera has established EMR integration and intelligent patient education (NEVA) for women's health, there is a gap in decision support for high-growth oncology products (Signatera / Altera).</p>
                     <div className="bg-white p-4 rounded-lg border">
                       <h3 className="font-semibold mb-2">Recommended Solution</h3>
-                      <p>Extend NEVA's proven intelligent assistant model to oncology workflows and create a "Same-Sample Intelligence Platform" that integrates Altera + Signatera into unified treatment and monitoring plans.</p>
+                      <p>Extend NEVA's assistant model to oncology workflows and create a "Same-Sample Intelligence Platform" that integrates Altera + Signatera into unified treatment and monitoring plans.</p>
                     </div>
                   </div>
                 </div>
 
-                {/* Solutions */}
+                {/* Solutions + light integration note for credibility */}
                 <div className="bg-white rounded-lg border mb-8">
                   <div className="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
                     <h2 className="text-2xl font-semibold">Proposed Innovation Solutions</h2>
@@ -77,24 +108,29 @@
                   <div className="p-6 space-y-6">
                     <div className="border-l-4 border-teal-400 pl-6">
                       <h3 className="text-xl font-semibold mb-2">1. Same-Sample Intelligence Platform™</h3>
-                      <p className="text-gray-600 mb-4">Intelligent integration of Altera + Signatera from single tissue sample</p>
+                      <p className="text-gray-600 mb-4">Intelligent integration of Altera + Signatera from a single tissue sample</p>
                       <div className="bg-teal-50 p-4 rounded-lg">
-                        <p className="text-sm">Automated treatment + monitoring plans, personalized care pathways, reduced provider cognitive load</p>
+                        <p className="text-sm">Automated treatment + monitoring plans, personalized pathways, reduced cognitive load</p>
                       </div>
                     </div>
                     <div className="border-l-4 border-blue-400 pl-6">
                       <h3 className="text-xl font-semibold mb-2">2. NEVA for Oncology</h3>
-                      <p className="text-gray-600 mb-4">Extend proven virtual assistant to Signatera/Altera workflows</p>
+                      <p className="text-gray-600 mb-4">Extend virtual assistant to Signatera / Altera workflows</p>
                       <div className="bg-blue-50 p-4 rounded-lg">
-                        <p className="text-sm">Intelligent result interpretation, treatment recommendations, clinical trial matching</p>
+                        <p className="text-sm">Result interpretation, treatment suggestions, clinical trial matching</p>
                       </div>
                     </div>
                     <div className="border-l-4 border-orange-400 pl-6">
                       <h3 className="text-xl font-semibold mb-2">3. Predictive Monitoring Intelligence</h3>
                       <p className="text-gray-600 mb-4">Proactive alerts and outcome predictions based on ctDNA trends</p>
                       <div className="bg-orange-50 p-4 rounded-lg">
-                        <p className="text-sm">Machine learning models for recurrence risk, monitoring schedules, early warning alerts</p>
+                        <p className="text-sm">Models for recurrence risk, monitoring schedules, early warning alerts</p>
                       </div>
+                    </div>
+
+                    {/* subtle standards call-out */}
+                    <div className="text-xs text-gray-500">
+                      <span className="font-semibold">Integration note:</span> Orders and results can flow via FHIR APIs and HL7 v2 (ORM/ORU) to support structured genomic + MRD data exchange in major EMRs.
                     </div>
                   </div>
                 </div>
@@ -102,8 +138,8 @@
                 {/* CTA */}
                 <div className="bg-teal-600 text-white rounded-lg p-8 text-center">
                   <h2 className="text-2xl font-bold mb-4">See These Innovations in Action</h2>
-                  <p className="mb-6">The following EMR mockups demonstrate how these strategic innovations would look in real clinical workflows.</p>
-                  <button 
+                  <p className="mb-6">The following EMR mockups show how these innovations could work in real clinical workflows.</p>
+                  <button
                     onClick={() => setTab('ordering')}
                     className="bg-white text-teal-600 px-8 py-3 rounded-lg font-semibold hover:bg-teal-50"
                   >
@@ -145,6 +181,7 @@
                 <div className="bg-white border rounded-lg">
                   <div className="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
                     <h2 className="text-xl font-semibold">Natera Precision Oncology Testing</h2>
+                    <p className="text-xs text-teal-100 mt-1">Integrated via FHIR-based ordering and HL7 v2 results for real-time decision support</p>
                   </div>
 
                   <div className="p-6">
@@ -188,14 +225,15 @@
                         INNOVATION
                       </div>
                       <h3 className="text-lg font-semibold mb-2">Same-Sample Intelligence Platform™</h3>
-                      <p className="mb-4">Intelligent clinical decision support that automatically creates integrated treatment + monitoring plans from a single tissue sample.</p>
+                      <p className="mb-4">Clinical decision support that automatically creates integrated treatment + monitoring plans from a single tissue sample.</p>
                       <div className="bg-teal-50 border border-teal-200 rounded-lg p-4">
                         <h4 className="font-semibold mb-2">Smart Clinical Recommendations</h4>
                         <div className="text-sm space-y-1">
-                          <div>✓ "Based on EGFR+ status: Start Osimertinib, monitor with Signatera every 8 weeks"</div>
+                          <div>✓ "Based on EGFR+ status: <span className="font-semibold">Consider</span> Osimertinib; monitor with Signatera every 8 weeks"</div>
                           <div>✓ "Patient profile matches 3 clinical trials for combination therapy"</div>
-                          <div>✓ "Predicted recurrence risk: Low (15%) based on mutation profile"</div>
+                          <div>✓ "<span className="italic">Conceptual</span> - Predicted recurrence risk (e.g., 'Low') based on mutation profile"</div>
                         </div>
+                        <div className="text-xs text-gray-500 mt-2">Concept feature - not a current Signatera report output</div>
                       </div>
                     </div>
 
@@ -242,10 +280,12 @@
               </div>
 
               <div className="max-w-6xl mx-auto p-6">
-                <div className="mb-8">
+                <div className="mb-1">
                   <h1 className="text-3xl font-bold text-gray-900 mb-2">Your Cancer Test Results</h1>
                   <p className="text-gray-600">Results from your tissue sample collected on July 15, 2025</p>
                 </div>
+                {/* subtle interoperability note */}
+                <div className="text-[11px] text-gray-500 mb-6">Data received via HL7 ORU^R01 and mapped to FHIR Genomics Observations for structured display.</div>
 
                 {/* Results Overview */}
                 <div className="bg-white rounded-lg shadow-sm border mb-8">
@@ -253,7 +293,7 @@
                     <h2 className="text-2xl font-semibold mb-2">Your Comprehensive Cancer Analysis</h2>
                     <p className="text-teal-100">Two tests from one tissue sample to guide your treatment and monitoring</p>
                   </div>
-                  
+
                   <div className="p-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                       {/* Altera explanation */}
@@ -265,7 +305,7 @@
                           <div className="bg-teal-50 p-4 rounded-lg">
                             <h4 className="font-semibold text-teal-900 mb-2">What we found:</h4>
                             <p className="text-teal-800 text-sm mb-3">
-                              Your tumor has specific genetic changes that we can target with personalized treatments.
+                              Your tumor has specific genetic changes that may be targeted with personalized treatments.
                             </p>
                             <div className="space-y-3">
                               <div className="bg-white p-3 rounded border">
@@ -273,23 +313,23 @@
                                   <span className="font-medium">EGFR Gene Change</span>
                                   <span className="text-xs bg-teal-200 text-teal-800 px-2 py-1 rounded">Treatable</span>
                                 </div>
-                                <p className="text-sm text-gray-700">There's an FDA-approved medication (Osimertinib) that specifically targets this change in your tumor.</p>
+                                <p className="text-sm text-gray-700">An FDA-approved medication (Osimertinib) is commonly used for certain EGFR-positive lung cancers.</p>
                               </div>
                               <div className="bg-white p-3 rounded border">
                                 <div className="flex justify-between items-center mb-1">
                                   <span className="font-medium">KRAS Gene Change</span>
                                   <span className="text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">Targeted Options</span>
                                 </div>
-                                <p className="text-sm text-gray-700">A newer targeted therapy (Sotorasib) may be effective for this specific genetic change.</p>
+                                <p className="text-sm text-gray-700">A targeted therapy (Sotorasib) may be effective for certain KRAS G12C–mutated lung cancers.</p>
                               </div>
                             </div>
                           </div>
-                          
+
                           <div className="bg-blue-50 p-4 rounded-lg">
                             <h4 className="font-semibold text-blue-900 mb-2">What this means for your treatment:</h4>
                             <ul className="text-blue-800 text-sm space-y-1">
-                              <li>• Your doctor can choose treatments specifically designed for your tumor type</li>
-                              <li>• These targeted treatments often work better than standard chemotherapy</li>
+                              <li>• Your doctor can consider treatments designed for your tumor type</li>
+                              <li>• Targeted treatments may work better than standard chemotherapy</li>
                               <li>• You may be eligible for clinical trials with promising new treatments</li>
                             </ul>
                           </div>
@@ -307,13 +347,13 @@
                             <p className="text-blue-800 text-sm mb-3">
                               We created a personalized "fingerprint" of your tumor to track in your blood over time.
                             </p>
-                            
+
                             <div className="bg-white p-4 rounded border">
                               <div className="text-center mb-3">
-                                <div className="text-2xl font-bold text-green-600">✓ Not Detected</div>
+                                <div className="text-2xl font-bold text-green-600">Negative — No molecular evidence of disease</div>
                                 <div className="text-sm text-gray-600">Current status (post-surgery)</div>
                               </div>
-                              
+
                               <div className="grid grid-cols-2 gap-4 text-sm">
                                 <div>
                                   <span className="font-medium">Monitoring method:</span>
@@ -321,17 +361,17 @@
                                 </div>
                                 <div>
                                   <span className="font-medium">Test frequency:</span>
-                                  <div className="text-gray-700">Every 2 months</div>
+                                  <div className="text-gray-700">Every 2 months (example; final schedule set by your care team)</div>
                                 </div>
                               </div>
                             </div>
                           </div>
-                          
+
                           <div className="bg-green-50 p-4 rounded-lg">
                             <h4 className="font-semibold text-green-900 mb-2">Why this helps you:</h4>
                             <ul className="text-green-800 text-sm space-y-1">
                               <li>• Can detect cancer returning months before scans would show it</li>
-                              <li>• Simple blood test - no need for invasive procedures</li>
+                              <li>• Simple blood test - no invasive procedures</li>
                               <li>• Helps your doctor adjust treatment if needed</li>
                               <li>• Gives you and your care team early warning and peace of mind</li>
                             </ul>
@@ -339,6 +379,9 @@
                         </div>
                       </div>
                     </div>
+
+                    {/* tiny note about standards under results */}
+                    <div className="text-[11px] text-gray-500 mt-6">Longitudinal ctDNA values are stored as discrete HL7 v2 Observations and surfaced via FHIR APIs for trend analysis.</div>
                   </div>
                 </div>
 
@@ -351,7 +394,7 @@
                     <h2 className="text-xl font-semibold">Enhanced Patient Education Portal</h2>
                     <p className="text-orange-100 text-sm">Personalized education based on your specific results</p>
                   </div>
-                  
+
                   <div className="p-6">
                     <div className="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-lg p-6">
                       <div className="flex items-start">
@@ -376,19 +419,20 @@
                               </button>
                             </div>
                           </div>
+                          <div className="text-[11px] text-gray-500 mt-4">Concept: link education via FHIR <code>RelatedArtifact</code> so modules auto-surface based on structured genomic/MRD results.</div>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Treatment Timeline */}
+                {/* Treatment Timeline - conceptual */}
                 <div className="bg-white rounded-lg shadow-sm border mb-8">
                   <div className="border-b p-6">
                     <h2 className="text-2xl font-semibold text-gray-900">Your Treatment & Monitoring Journey</h2>
-                    <p className="text-gray-600 mt-2">Here's what happens next based on your results</p>
+                    <p className="text-gray-600 mt-2">Concept feature - example guidance for patients</p>
                   </div>
-                  
+
                   <div className="p-6">
                     <div className="relative">
                       <div className="space-y-8">
@@ -413,8 +457,8 @@
                           </div>
                           <div className="ml-6">
                             <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
-                              <h3 className="font-semibold text-blue-900 mb-2">Step 2: Start Targeted Treatment</h3>
-                              <p className="text-blue-800 text-sm mb-2">Begin Osimertinib therapy based on your EGFR gene change.</p>
+                              <h3 className="font-semibold text-blue-900 mb-2">Step 2: Consider Targeted Treatment</h3>
+                              <p className="text-blue-800 text-sm mb-2">Example: Osimertinib for certain EGFR-positive lung cancers.</p>
                               <div className="text-xs text-blue-700">Scheduled: Next appointment</div>
                             </div>
                           </div>
@@ -457,7 +501,7 @@
                     <h2 className="text-2xl font-semibold text-gray-900">Learn More About Your Results</h2>
                     <p className="text-gray-600 mt-2">Educational resources to help you understand your care</p>
                   </div>
-                  
+
                   <div className="p-6">
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                       <div className="bg-teal-50 p-4 rounded-lg border border-teal-200">
@@ -467,7 +511,7 @@
                           Read More →
                         </button>
                       </div>
-                      
+
                       <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
                         <h3 className="font-semibold text-blue-900 mb-2">ctDNA Monitoring</h3>
                         <p className="text-blue-800 text-sm mb-3">How blood tests can track your cancer treatment progress.</p>
@@ -475,7 +519,7 @@
                           Watch Video →
                         </button>
                       </div>
-                      
+
                       <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
                         <h3 className="font-semibold text-purple-900 mb-2">Clinical Trials</h3>
                         <p className="text-purple-800 text-sm mb-3">Explore clinical trial options based on your genetic profile.</p>
@@ -519,12 +563,12 @@
               <div className="flex justify-between items-center">
                 <div className="flex flex-wrap gap-2">
                   {tabs.map((t) => (
-                    <button 
+                    <button
                       key={t.id}
                       onClick={() => setTab(t.id)}
                       className={`px-6 py-3 rounded-lg font-medium ${
-                        tab === t.id 
-                          ? 'bg-teal-600 text-white' 
+                        tab === t.id
+                          ? 'bg-teal-600 text-white'
                           : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                       }`}
                     >
