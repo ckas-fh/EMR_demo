@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Natera EMR Integration Demo</title>
+  <!-- Tailwind (CDN for quick demo) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- React 18 UMD + Babel for JSX in the browser (fine for demos) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="min-h-screen bg-gray-50">
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState } = React;
+
+    function NateraDemo() {
+      const [tab, setTab] = useState('strategy');
+
+      const tabs = [
+        { id: 'strategy', name: '1. Product Strategy' },
+        { id: 'ordering', name: '2. EMR Ordering' },
+        { id: 'patient', name: '3. Patient Portal' }
+      ];
+
+      return (
+        <div className="min-h-screen bg-gray-50">
+          {/* Strategy Tab */}
+          {tab === 'strategy' && (
+            <div className="p-6">
+              <div className="max-w-6xl mx-auto">
+                {/* Header */}
+                <div className="bg-teal-700 text-white rounded-lg p-8 mb-8">
+                  <h1 className="text-3xl font-bold mb-4">Natera EMR Integration Strategy</h1>
+                  <p className="text-xl mb-4">Product Analysis & Innovation Roadmap</p>
+                  <div className="bg-teal-600 rounded-lg p-4">
+                    <p>Strategic assessment of Natera's current EMR capabilities and proposed innovations to accelerate growth in the $5B+ precision oncology market</p>
+                  </div>
+                </div>
+
+                {/* Key Stats */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                  <div className="bg-white rounded-lg p-6 text-center border">
+                    <div className="text-3xl font-bold text-teal-600 mb-2">60%</div>
+                    <div className="text-gray-600">Signatera Volume Growth</div>
+                  </div>
+                  <div className="bg-white rounded-lg p-6 text-center border">
+                    <div className="text-3xl font-bold text-teal-600 mb-2">$5B</div>
+                    <div className="text-gray-600">Potential Market Size</div>
+                  </div>
+                  <div className="bg-white rounded-lg p-6 text-center border">
+                    <div className="text-3xl font-bold text-teal-600 mb-2">40%</div>
+                    <div className="text-gray-600">US Oncologists Ordering</div>
+                  </div>
+                </div>
+
+                {/* Key Finding */}
+                <div className="bg-white rounded-lg border p-6 mb-8">
+                  <div className="bg-amber-50 border-l-4 border-amber-400 p-6">
+                    <h2 className="text-xl font-semibold mb-3">Key Finding</h2>
+                    <p className="mb-4">While Natera has established strong EMR integration and intelligent patient education (NEVA) for women's health, there's a significant gap in clinical decision support for their highest-growth oncology products (Signatera/Altera).</p>
+                    <div className="bg-white p-4 rounded-lg border">
+                      <h3 className="font-semibold mb-2">Recommended Solution</h3>
+                      <p>Extend NEVA's proven intelligent assistant model to oncology workflows and create a "Same-Sample Intelligence Platform" that integrates Altera + Signatera into unified treatment and monitoring plans.</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Solutions */}
+                <div className="bg-white rounded-lg border mb-8">
+                  <div className="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
+                    <h2 className="text-2xl font-semibold">Proposed Innovation Solutions</h2>
+                  </div>
+                  <div className="p-6 space-y-6">
+                    <div className="border-l-4 border-teal-400 pl-6">
+                      <h3 className="text-xl font-semibold mb-2">1. Same-Sample Intelligence Platform™</h3>
+                      <p className="text-gray-600 mb-4">Intelligent integration of Altera + Signatera from single tissue sample</p>
+                      <div className="bg-teal-50 p-4 rounded-lg">
+                        <p className="text-sm">Automated treatment + monitoring plans, personalized care pathways, reduced provider cognitive load</p>
+                      </div>
+                    </div>
+                    <div className="border-l-4 border-blue-400 pl-6">
+                      <h3 className="text-xl font-semibold mb-2">2. NEVA for Oncology</h3>
+                      <p className="text-gray-600 mb-4">Extend proven virtual assistant to Signatera/Altera workflows</p>
+                      <div className="bg-blue-50 p-4 rounded-lg">
+                        <p className="text-sm">Intelligent result interpretation, treatment recommendations, clinical trial matching</p>
+                      </div>
+                    </div>
+                    <div className="border-l-4 border-orange-400 pl-6">
+                      <h3 className="text-xl font-semibold mb-2">3. Predictive Monitoring Intelligence</h3>
+                      <p className="text-gray-600 mb-4">Proactive alerts and outcome predictions based on ctDNA trends</p>
+                      <div className="bg-orange-50 p-4 rounded-lg">
+                        <p className="text-sm">Machine learning models for recurrence risk, monitoring schedules, early warning alerts</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CTA */}
+                <div className="bg-teal-600 text-white rounded-lg p-8 text-center">
+                  <h2 className="text-2xl font-bold mb-4">See These Innovations in Action</h2>
+                  <p className="mb-6">The following EMR mockups demonstrate how these strategic innovations would look in real clinical workflows.</p>
+                  <button 
+                    onClick={() => setTab('ordering')}
+                    className="bg-white text-teal-600 px-8 py-3 rounded-lg font-semibold hover:bg-teal-50"
+                  >
+                    Explore EMR Integration Mockups →
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Ordering Tab */}
+          {tab === 'ordering' && (
+            <div>
+              {/* Epic Header */}
+              <div className="bg-slate-800 text-white p-4">
+                <div className="flex justify-between">
+                  <div className="flex space-x-4">
+                    <div className="text-xl font-semibold">Epic</div>
+                    <div className="text-sm opacity-90">Orders • Laboratory</div>
+                  </div>
+                  <div className="text-sm">Dr. Sarah Martinez, MD | Oncology Dept</div>
+                </div>
+              </div>
+
+              {/* Patient Banner */}
+              <div className="bg-gray-100 border-b p-4">
+                <div className="flex flex-wrap gap-4">
+                  <span className="font-semibold">Johnson, Michael R</span>
+                  <span className="text-gray-600">DOB: 03/15/1968 (Age: 55)</span>
+                  <span className="text-gray-600">MRN: 78945612</span>
+                  <span className="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Stage IIIA Lung Adenocarcinoma</span>
+                </div>
+              </div>
+
+              <div className="p-6">
+                <h1 className="text-2xl font-semibold mb-6">Laboratory Order Entry</h1>
+
+                {/* Tests */}
+                <div className="bg-white border rounded-lg">
+                  <div className="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
+                    <h2 className="text-xl font-semibold">Natera Precision Oncology Testing</h2>
+                  </div>
+
+                  <div className="p-6">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                      {/* Altera */}
+                      <div className="border-2 border-teal-500 bg-teal-50 rounded-lg p-5">
+                        <div className="flex justify-between mb-3">
+                          <div>
+                            <h3 className="font-semibold text-lg">Altera</h3>
+                            <p className="text-sm text-gray-600">Comprehensive Genomic Profiling</p>
+                          </div>
+                          <div className="text-xs text-gray-500">CPT: 81455</div>
+                        </div>
+                        <p className="text-sm mb-3">Identifies actionable mutations and treatment options</p>
+                        <div className="text-xs text-gray-600">
+                          <div>Sample: FFPE Tissue Block</div>
+                          <div>TAT: 10-14 business days</div>
+                        </div>
+                      </div>
+
+                      {/* Signatera */}
+                      <div className="border-2 border-teal-500 bg-teal-50 rounded-lg p-5">
+                        <div className="flex justify-between mb-3">
+                          <div>
+                            <h3 className="font-semibold text-lg">Signatera</h3>
+                            <p className="text-sm text-gray-600">ctDNA Molecular Residual Disease</p>
+                          </div>
+                          <div className="text-xs text-gray-500">CPT: 81479</div>
+                        </div>
+                        <p className="text-sm mb-3">Personalized ctDNA monitoring for recurrence detection</p>
+                        <div className="text-xs text-gray-600">
+                          <div>Sample: FFPE Tissue + Blood</div>
+                          <div>TAT: 7-10 business days</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Innovation */}
+                    <div className="bg-green-50 border-2 border-teal-400 rounded-lg p-6 mb-6 relative">
+                      <div className="absolute -top-3 -right-3 bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        INNOVATION
+                      </div>
+                      <h3 className="text-lg font-semibold mb-2">Same-Sample Intelligence Platform™</h3>
+                      <p className="mb-4">Intelligent clinical decision support that automatically creates integrated treatment + monitoring plans from a single tissue sample.</p>
+                      <div className="bg-teal-50 border border-teal-200 rounded-lg p-4">
+                        <h4 className="font-semibold mb-2">Smart Clinical Recommendations</h4>
+                        <div className="text-sm space-y-1">
+                          <div>✓ "Based on EGFR+ status: Start Osimertinib, monitor with Signatera every 8 weeks"</div>
+                          <div>✓ "Patient profile matches 3 clinical trials for combination therapy"</div>
+                          <div>✓ "Predicted recurrence risk: Low (15%) based on mutation profile"</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Order Summary */}
+                    <div className="border-t pt-6">
+                      <div className="flex justify-between">
+                        <div>
+                          <h4 className="font-semibold mb-2">Order Summary</h4>
+                          <div className="text-sm space-y-1">
+                            <div>✓ Altera - Comprehensive Genomic Profiling</div>
+                            <div>✓ Signatera - ctDNA MRD Monitoring</div>
+                            <div className="text-xs text-teal-600 font-medium">Same-Sample Intelligence Platform enabled</div>
+                          </div>
+                        </div>
+                        <button className="px-6 py-2 bg-teal-600 text-white rounded-md">
+                          Place Order
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Patient Tab */}
+          {tab === 'patient' && (
+            <div>
+              {/* Patient Portal Header */}
+              <div className="bg-white shadow-sm">
+                <div className="max-w-6xl mx-auto px-6 py-4">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center space-x-4">
+                      <div className="text-2xl font-bold text-teal-600">MyChart</div>
+                      <div className="text-sm text-gray-600">Test Results</div>
+                    </div>
+                    <div className="flex items-center space-x-4 text-sm text-gray-600">
+                      <span>Michael Johnson</span>
+                      <span>|</span>
+                      <span>DOB: 03/15/1968</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="max-w-6xl mx-auto p-6">
+                <div className="mb-8">
+                  <h1 className="text-3xl font-bold text-gray-900 mb-2">Your Cancer Test Results</h1>
+                  <p className="text-gray-600">Results from your tissue sample collected on July 15, 2025</p>
+                </div>
+
+                {/* Results Overview */}
+                <div className="bg-white rounded-lg shadow-sm border mb-8">
+                  <div className="bg-gradient-to-r from-teal-500 to-blue-500 text-white p-6">
+                    <h2 className="text-2xl font-semibold mb-2">Your Comprehensive Cancer Analysis</h2>
+                    <p className="text-teal-100">Two tests from one tissue sample to guide your treatment and monitoring</p>
+                  </div>
+                  
+                  <div className="p-6">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Altera explanation */}
+                      <div className="border-l-4 border-teal-500 pl-6">
+                        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+                          Your Tumor's Genetic Profile (Altera)
+                        </h3>
+                        <div className="space-y-4">
+                          <div className="bg-teal-50 p-4 rounded-lg">
+                            <h4 className="font-semibold text-teal-900 mb-2">What we found:</h4>
+                            <p className="text-teal-800 text-sm mb-3">
+                              Your tumor has specific genetic changes that we can target with personalized treatments.
+                            </p>
+                            <div className="space-y-3">
+                              <div className="bg-white p-3 rounded border">
+                                <div className="flex justify-between items-center mb-1">
+                                  <span className="font-medium">EGFR Gene Change</span>
+                                  <span className="text-xs bg-teal-200 text-teal-800 px-2 py-1 rounded">Treatable</span>
+                                </div>
+                                <p className="text-sm text-gray-700">There's an FDA-approved medication (Osimertinib) that specifically targets this change in your tumor.</p>
+                              </div>
+                              <div className="bg-white p-3 rounded border">
+                                <div className="flex justify-between items-center mb-1">
+                                  <span className="font-medium">KRAS Gene Change</span>
+                                  <span className="text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">Targeted Options</span>
+                                </div>
+                                <p className="text-sm text-gray-700">A newer targeted therapy (Sotorasib) may be effective for this specific genetic change.</p>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          <div className="bg-blue-50 p-4 rounded-lg">
+                            <h4 className="font-semibold text-blue-900 mb-2">What this means for your treatment:</h4>
+                            <ul className="text-blue-800 text-sm space-y-1">
+                              <li>• Your doctor can choose treatments specifically designed for your tumor type</li>
+                              <li>• These targeted treatments often work better than standard chemotherapy</li>
+                              <li>• You may be eligible for clinical trials with promising new treatments</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Signatera explanation */}
+                      <div className="border-l-4 border-blue-500 pl-6">
+                        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+                          Your Personalized Monitoring Plan (Signatera)
+                        </h3>
+                        <div className="space-y-4">
+                          <div className="bg-blue-50 p-4 rounded-lg">
+                            <h4 className="font-semibold text-blue-900 mb-2">How we'll monitor you:</h4>
+                            <p className="text-blue-800 text-sm mb-3">
+                              We created a personalized "fingerprint" of your tumor to track in your blood over time.
+                            </p>
+                            
+                            <div className="bg-white p-4 rounded border">
+                              <div className="text-center mb-3">
+                                <div className="text-2xl font-bold text-green-600">✓ Not Detected</div>
+                                <div className="text-sm text-gray-600">Current status (post-surgery)</div>
+                              </div>
+                              
+                              <div className="grid grid-cols-2 gap-4 text-sm">
+                                <div>
+                                  <span className="font-medium">Monitoring method:</span>
+                                  <div className="text-gray-700">Simple blood test</div>
+                                </div>
+                                <div>
+                                  <span className="font-medium">Test frequency:</span>
+                                  <div className="text-gray-700">Every 2 months</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          <div className="bg-green-50 p-4 rounded-lg">
+                            <h4 className="font-semibold text-green-900 mb-2">Why this helps you:</h4>
+                            <ul className="text-green-800 text-sm space-y-1">
+                              <li>• Can detect cancer returning months before scans would show it</li>
+                              <li>• Simple blood test - no need for invasive procedures</li>
+                              <li>• Helps your doctor adjust treatment if needed</li>
+                              <li>• Gives you and your care team early warning and peace of mind</li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Enhanced Patient Education - Innovation */}
+                <div className="bg-white rounded-lg shadow-sm border mb-8">
+                  <div className="bg-gradient-to-r from-orange-500 to-red-500 text-white px-6 py-4 rounded-t-lg relative">
+                    <div className="absolute -top-3 -right-3 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                      INNOVATION
+                    </div>
+                    <h2 className="text-xl font-semibold">Enhanced Patient Education Portal</h2>
+                    <p className="text-orange-100 text-sm">Personalized education based on your specific results</p>
+                  </div>
+                  
+                  <div className="p-6">
+                    <div className="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-lg p-6">
+                      <div className="flex items-start">
+                        <div className="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                          <span className="text-white font-bold text-sm">EDU</span>
+                        </div>
+                        <div className="flex-1">
+                          <h3 className="font-semibold text-purple-900 mb-3">Personalized Learning Modules</h3>
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div className="bg-white p-4 rounded-lg border">
+                              <h4 className="font-semibold text-gray-900 mb-2">Understanding Your EGFR Mutation</h4>
+                              <p className="text-sm text-gray-700 mb-3">Interactive guide explaining how your specific genetic change affects treatment options.</p>
+                              <button className="text-purple-600 text-sm font-medium hover:underline">
+                                Start Learning Module →
+                              </button>
+                            </div>
+                            <div className="bg-white p-4 rounded-lg border">
+                              <h4 className="font-semibold text-gray-900 mb-2">Blood Test Monitoring Explained</h4>
+                              <p className="text-sm text-gray-700 mb-3">Learn how Signatera tracks your cancer with simple blood tests.</p>
+                              <button className="text-purple-600 text-sm font-medium hover:underline">
+                                Watch Video →
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Treatment Timeline */}
+                <div className="bg-white rounded-lg shadow-sm border mb-8">
+                  <div className="border-b p-6">
+                    <h2 className="text-2xl font-semibold text-gray-900">Your Treatment & Monitoring Journey</h2>
+                    <p className="text-gray-600 mt-2">Here's what happens next based on your results</p>
+                  </div>
+                  
+                  <div className="p-6">
+                    <div className="relative">
+                      <div className="space-y-8">
+                        {/* Current Step */}
+                        <div className="flex items-start">
+                          <div className="w-16 h-16 bg-teal-500 rounded-full flex items-center justify-center text-white font-bold">
+                            ✓
+                          </div>
+                          <div className="ml-6">
+                            <div className="bg-teal-50 p-4 rounded-lg border border-teal-200">
+                              <h3 className="font-semibold text-teal-900 mb-2">Step 1: Testing Complete</h3>
+                              <p className="text-teal-800 text-sm mb-2">Your tissue sample has been analyzed with both tests.</p>
+                              <div className="text-xs text-teal-700">Completed: July 28, 2025</div>
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Next Step */}
+                        <div className="flex items-start">
+                          <div className="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
+                            2
+                          </div>
+                          <div className="ml-6">
+                            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                              <h3 className="font-semibold text-blue-900 mb-2">Step 2: Start Targeted Treatment</h3>
+                              <p className="text-blue-800 text-sm mb-2">Begin Osimertinib therapy based on your EGFR gene change.</p>
+                              <div className="text-xs text-blue-700">Scheduled: Next appointment</div>
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Future Steps */}
+                        <div className="flex items-start">
+                          <div className="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold">
+                            3
+                          </div>
+                          <div className="ml-6">
+                            <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
+                              <h3 className="font-semibold text-purple-900 mb-2">Step 3: Regular Monitoring</h3>
+                              <p className="text-purple-800 text-sm mb-2">Blood tests every 2 months to track treatment response.</p>
+                              <div className="text-xs text-purple-700">First monitoring: September 2025</div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="flex items-start">
+                          <div className="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold">
+                            4
+                          </div>
+                          <div className="ml-6">
+                            <div className="bg-orange-50 p-4 rounded-lg border border-orange-200">
+                              <h3 className="text-orange-900 font-semibold mb-2">Step 4: Ongoing Care</h3>
+                              <p className="text-orange-800 text-sm mb-2">Treatment adjustments based on monitoring results as needed.</p>
+                              <div className="text-xs text-orange-700">Ongoing collaboration with your care team</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Educational Resources */}
+                <div className="bg-white rounded-lg shadow-sm border mb-8">
+                  <div className="border-b p-6">
+                    <h2 className="text-2xl font-semibold text-gray-900">Learn More About Your Results</h2>
+                    <p className="text-gray-600 mt-2">Educational resources to help you understand your care</p>
+                  </div>
+                  
+                  <div className="p-6">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                      <div className="bg-teal-50 p-4 rounded-lg border border-teal-200">
+                        <h3 className="font-semibold text-teal-900 mb-2">Understanding EGFR</h3>
+                        <p className="text-teal-800 text-sm mb-3">Learn about EGFR gene changes and targeted treatments.</p>
+                        <button className="text-teal-600 text-sm font-medium hover:underline">
+                          Read More →
+                        </button>
+                      </div>
+                      
+                      <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h3 className="font-semibold text-blue-900 mb-2">ctDNA Monitoring</h3>
+                        <p className="text-blue-800 text-sm mb-3">How blood tests can track your cancer treatment progress.</p>
+                        <button className="text-blue-600 text-sm font-medium hover:underline">
+                          Watch Video →
+                        </button>
+                      </div>
+                      
+                      <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
+                        <h3 className="font-semibold text-purple-900 mb-2">Clinical Trials</h3>
+                        <p className="text-purple-800 text-sm mb-3">Explore clinical trial options based on your genetic profile.</p>
+                        <button className="text-purple-600 text-sm font-medium hover:underline">
+                          Find Trials →
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Contact Information */}
+                <div className="bg-gradient-to-r from-blue-50 to-teal-50 rounded-lg border p-6">
+                  <h2 className="text-xl font-semibold text-gray-900 mb-4">Questions About Your Results?</h2>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                      <h3 className="font-semibold text-gray-900 mb-2">Your Care Team</h3>
+                      <div className="space-y-2 text-sm text-gray-700">
+                        <div>Dr. Sarah Martinez, MD - Oncologist</div>
+                        <div>Phone: (555) 123-4567</div>
+                        <div>Email: martinez@hospital.org</div>
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-gray-900 mb-2">Genetic Counseling</h3>
+                      <div className="space-y-2 text-sm text-gray-700">
+                        <div>Available to discuss your genetic results</div>
+                        <div>Phone: (555) 123-4568</div>
+                        <div>Schedule online through patient portal</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Navigation */}
+          <div className="fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg">
+            <div className="max-w-7xl mx-auto px-6 py-4">
+              <div className="flex justify-between items-center">
+                <div className="flex flex-wrap gap-2">
+                  {tabs.map((t) => (
+                    <button 
+                      key={t.id}
+                      onClick={() => setTab(t.id)}
+                      className={`px-6 py-3 rounded-lg font-medium ${
+                        tab === t.id 
+                          ? 'bg-teal-600 text-white' 
+                          : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                      }`}
+                    >
+                      {t.name}
+                    </button>
+                  ))}
+                </div>
+                <div className="text-sm text-gray-600">
+                  Natera EMR Integration • Portfolio by Caroline Kasman
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="pb-20"></div>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<NateraDemo />);
+  </script>
+</body>
+</html>
